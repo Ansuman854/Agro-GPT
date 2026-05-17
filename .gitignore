@@ -171,9 +171,6 @@ backend/uploads/
 backend/outputs/
 
 # Model weights
-models/
-*.pth
-*.pt
 
 # Dataset
 data/
